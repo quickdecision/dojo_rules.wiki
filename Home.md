@@ -1,5 +1,5 @@
 Welcome to the dojo_rules wiki!
 
-All members should read the rules
+All members should read 
 
-https://github.com/deadlyvipers
+[origin](https://github.com/deadlyvipers)
